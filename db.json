@@ -1,0 +1,131 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@mail.ru",
+      "password": "123456",
+      "name": "Admin"
+    }
+  ],
+  "games": [
+    {
+      "id": "1",
+      "title": "Stardew Valley",
+      "genre": "sim",
+      "genreLabel": "Симулятор",
+      "badgeClass": "",
+      "price": 399,
+      "oldPrice": 599,
+      "discount": "-33%",
+      "image": "images/stardew.jpg",
+      "rating": 4.9,
+      "reviewsCount": 12480,
+      "isHit": true,
+      "shortDesc": "Уезжаете из душного офиса в наследственную ферму деда. Фермерство, рыбалка, шахты, фестивали и свадьбы — в самой уютной игре про деревню."
+    },
+    {
+      "id": "2",
+      "title": "The Sims 4",
+      "genre": "sim",
+      "genreLabel": "Симулятор",
+      "badgeClass": "",
+      "price": 999,
+      "image": "images/sims4.jpg",
+      "rating": 4.6,
+      "reviewsCount": 8420,
+      "isHit": false,
+      "shortDesc": "Создавайте уникальных персонажей, стройте дома мечты и управляйте их жизнями."
+    },
+    {
+      "id": "3",
+      "title": "Coffee Talk",
+      "genre": "sim",
+      "genreLabel": "Симулятор",
+      "badgeClass": "",
+      "price": 349,
+      "image": "images/coffeetalk.jpg",
+      "rating": 4.8,
+      "reviewsCount": 3150,
+      "isHit": false,
+      "shortDesc": "Ночная кофейня в альтернативном Сиэтле: варите тёплые напитки и слушайте истории гостей."
+    },
+    {
+      "id": "4",
+      "title": "Slime Rancher",
+      "genre": "sim",
+      "genreLabel": "Симулятор",
+      "badgeClass": "",
+      "price": 449,
+      "image": "images/slime.jpg",
+      "rating": 4.9,
+      "reviewsCount": 9800,
+      "isHit": false,
+      "shortDesc": "Исследуйте далёкую планету, собирайте милых слаймов и развивайте собственное ранчо."
+    },
+    {
+      "id": "5",
+      "title": "Spiritfarer",
+      "genre": "adventure",
+      "genreLabel": "Приключение",
+      "badgeClass": "badge-lavender",
+      "price": 549,
+      "image": "images/spiritfarer.jpg",
+      "rating": 4.9,
+      "reviewsCount": 6210,
+      "isHit": true,
+      "shortDesc": "Уютная игра о прощании: стройте корабль, исследуйте моря и заботьтесь о друзьях-духах."
+    },
+    {
+      "id": "6",
+      "title": "A Short Hike",
+      "genre": "adventure",
+      "genreLabel": "Приключение",
+      "badgeClass": "badge-lavender",
+      "price": 249,
+      "image": "images/shorthike.jpg",
+      "rating": 4.9,
+      "reviewsCount": 4300,
+      "isHit": false,
+      "shortDesc": "Небольшая душевная прогулка к вершине горы: карабкайтесь, летайте и встречайте забавных зверей."
+    },
+    {
+      "id": "7",
+      "title": "It Takes Two",
+      "genre": "adventure",
+      "genreLabel": "Приключение",
+      "badgeClass": "badge-lavender",
+      "price": 599,
+      "image": "images/ittakestwo.jpg",
+      "rating": 4.9,
+      "reviewsCount": 15600,
+      "isHit": true,
+      "shortDesc": "Безумное кооперативное приключение для двоих с постоянно меняющимися механиками."
+    },
+    {
+      "id": "8",
+      "title": "Unpacking",
+      "genre": "puzzle",
+      "genreLabel": "Головоломка",
+      "badgeClass": "badge-mint",
+      "price": 299,
+      "image": "images/unpacking.jpg",
+      "rating": 4.8,
+      "reviewsCount": 5100,
+      "isHit": true,
+      "shortDesc": "Медитативная головоломка о переездах: распаковывайте коробки и узнавайте историю жизни через вещи."
+    },
+    {
+      "id": "9",
+      "title": "Portal 2",
+      "genre": "puzzle",
+      "genreLabel": "Головоломка",
+      "badgeClass": "badge-mint",
+      "price": 199,
+      "image": "images/portal2.jpg",
+      "rating": 5.0,
+      "reviewsCount": 24900,
+      "isHit": false,
+      "shortDesc": "Культовая головоломка от первого лица с портальной пушкой и блестящим юмором."
+    }
+  ]
+}
